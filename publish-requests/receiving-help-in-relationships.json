@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-156",
+  "slug": "receiving-help-in-relationships",
+  "parent_map": "life/rebuild/relation/people-pleasing-rejection",
+  "cover": "assets/rebuild/receiving-help-in-relationships-cover.webp",
+  "marker": "REBUILD_R3_156_RECEIVING_HELP_20261129",
+  "job_id": "REBUILD-R3-156-RECEIVING-HELP-20261129-001"
+}
