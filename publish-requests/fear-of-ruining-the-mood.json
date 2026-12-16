@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-158",
+  "slug": "fear-of-ruining-the-mood",
+  "parent_map": "life/rebuild/relation/people-pleasing-rejection",
+  "cover": "assets/rebuild/fear-of-ruining-the-mood-cover.webp",
+  "marker": "REBUILD_R3_158_RUINING_MOOD_20261216",
+  "job_id": "REBUILD-R3-158-RUINING-MOOD-20261216-001"
+}
