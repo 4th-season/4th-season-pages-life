@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-157",
+  "slug": "habit-of-yielding-first",
+  "parent_map": "life/rebuild/relation/people-pleasing-rejection",
+  "cover": "assets/rebuild/habit-of-yielding-first-cover.webp",
+  "marker": "REBUILD_R3_157_YIELDING_FIRST_20261216",
+  "job_id": "REBUILD-R3-157-YIELDING-FIRST-20261216-001"
+}
