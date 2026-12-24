@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-159",
+  "slug": "unable-to-express-discomfort",
+  "parent_map": "life/rebuild/relation/conflict-silence",
+  "cover": "assets/rebuild/unable-to-express-discomfort-cover.webp",
+  "marker": "REBUILD_R3_159_EXPRESS_DISCOMFORT_20261224",
+  "job_id": "REBUILD-R3-159-EXPRESS-DISCOMFORT-20261224-001"
+}
