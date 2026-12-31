@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-160",
+  "slug": "anxiety-after-saying-no",
+  "parent_map": "life/rebuild/relation/people-pleasing-rejection",
+  "cover": "assets/rebuild/anxiety-after-saying-no-cover.webp",
+  "marker": "REBUILD_R3_160_ANXIETY_AFTER_NO_20261231",
+  "job_id": "REBUILD-R3-160-ANXIETY-AFTER-NO-20261231-001"
+}
