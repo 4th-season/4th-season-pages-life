@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REBUILD-R3-161",
+  "slug": "taking-responsibility-for-others-moods",
+  "parent_map": "life/rebuild/relation/conflict-silence",
+  "cover": "assets/rebuild/taking-responsibility-for-others-moods-cover.webp",
+  "marker": "REBUILD_R3_161_OTHERS_MOODS_20270101",
+  "job_id": "REBUILD-R3-161-OTHERS-MOODS-20270101-001"
+}
